@@ -22,7 +22,7 @@
     "esbuild": "^0.28.2",
     "oxfmt": "^0.81.0",
     "oxlint": "^1.96.0",
-    "oxlint-plugin-awscdk": "^1.0.4",
+    "oxlint-plugin-awscdk": "^1.0.5",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
   }
