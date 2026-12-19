@@ -10,18 +10,18 @@ allowBuilds:
 minimumReleaseAge: 10080 # 7 days in minutes
 
 minimumReleaseAgeExclude:
-  - pnpm@12.29.0
-  - node@26.15.0
-  - '@next/env@16.5.2'
-  - '@next/swc-darwin-arm64@16.5.2'
-  - '@next/swc-darwin-x64@16.5.2'
-  - '@next/swc-linux-arm64-gnu@16.5.2'
-  - '@next/swc-linux-arm64-musl@16.5.2'
-  - '@next/swc-linux-x64-gnu@16.5.2'
-  - '@next/swc-linux-x64-musl@16.5.2'
-  - '@next/swc-win32-arm64-msvc@16.5.2'
-  - '@next/swc-win32-x64-msvc@16.5.2'
-  - next@16.5.2
+  - pnpm@12.30.1
+  - node@26.15.1
+  - '@next/env@16.5.3'
+  - '@next/swc-darwin-arm64@16.5.3'
+  - '@next/swc-darwin-x64@16.5.3'
+  - '@next/swc-linux-arm64-gnu@16.5.3'
+  - '@next/swc-linux-arm64-musl@16.5.3'
+  - '@next/swc-linux-x64-gnu@16.5.3'
+  - '@next/swc-linux-x64-musl@16.5.3'
+  - '@next/swc-win32-arm64-msvc@16.5.3'
+  - '@next/swc-win32-x64-msvc@16.5.3'
+  - next@16.5.3
   
 overrides:
   semver: '>=7'
