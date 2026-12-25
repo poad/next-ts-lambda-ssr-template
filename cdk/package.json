@@ -24,6 +24,6 @@
     "oxlint": "^1.98.0",
     "oxlint-plugin-awscdk": "^1.0.6",
     "tsx": "^4.23.16",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
